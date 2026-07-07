@@ -1,0 +1,25 @@
+================================================================================
+CHAIN sensitivity analysis report (standard OFAT protocol)
+Generated at: 2026-05-08 00:14:38
+Random seeds: [0]
+Episodes per config: 500
+Baseline config: {'reg_coef': 1.0, 'reg_his_idx': 2, 'invest_window_size': 10, 'decay_factor': 0.8}
+Primary metric: mean_last_k_goal_sr_mean (Last-5 evals)
+================================================================================
+
+--- exp4_decay_factor (decay_factor) ---
+tested values: [0.5, 0.7, 0.8, 0.9, 0.95]
+best decay_factor: 0.8
+last-k goal sr: 1.000 +/- 0.000
+auc goal sr: 0.875 +/- 0.000
+mean reward: 614.12 +/- 0.00
+mean pcr loss: 0.00031 +/- 0.00000
+sensitivity level: medium (range=0.233)
+
+--- significance tests (Welch t-test) ---
+exp4_decay_factor_last_k_goal_sr: baseline=0.8 vs best=0.8 | metric=mean_last_k_goal_sr | p=nan | significant=False
+exp4_decay_factor_auc_goal_sr: baseline=0.8 vs best=0.8 | metric=auc_goal_sr | p=nan | significant=False
+
+--- recommended config ---
+{'decay_factor': 0.8}
+================================================================================

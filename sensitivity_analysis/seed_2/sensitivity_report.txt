@@ -1,0 +1,58 @@
+================================================================================
+CHAIN sensitivity analysis report (standard OFAT protocol)
+Generated at: 2026-05-07 08:53:48
+Random seeds: [2]
+Episodes per config: 500
+Baseline config: {'reg_coef': 1.0, 'reg_his_idx': 2, 'invest_window_size': 10, 'decay_factor': 0.8}
+Primary metric: mean_last_k_goal_sr_mean (Last-5 evals)
+================================================================================
+
+--- exp1_reg_coef (reg_coef) ---
+tested values: [0.1, 0.5, 1.0, 2.0, 5.0]
+best reg_coef: 1.0
+last-k goal sr: 1.000 +/- 0.000
+auc goal sr: 0.819 +/- 0.000
+mean reward: 700.62 +/- 0.00
+mean pcr loss: 0.00029 +/- 0.00000
+sensitivity level: low (range=0.067)
+
+--- exp2_reg_his_idx (reg_his_idx) ---
+tested values: [1, 2, 3, 5]
+best reg_his_idx: 1
+last-k goal sr: 1.000 +/- 0.000
+auc goal sr: 0.889 +/- 0.000
+mean reward: 832.82 +/- 0.00
+mean pcr loss: 0.00033 +/- 0.00000
+sensitivity level: low (range=0.000)
+
+--- exp3_invest_window_size (invest_window_size) ---
+tested values: [5, 10, 20]
+best invest_window_size: 10
+last-k goal sr: 1.000 +/- 0.000
+auc goal sr: 0.903 +/- 0.000
+mean reward: 665.27 +/- 0.00
+mean pcr loss: 0.00026 +/- 0.00000
+sensitivity level: medium (range=0.200)
+
+--- exp4_decay_factor (decay_factor) ---
+tested values: [0.5, 0.7, 0.8, 0.9, 0.95]
+best decay_factor: 0.95
+last-k goal sr: 1.000 +/- 0.000
+auc goal sr: 0.882 +/- 0.000
+mean reward: 584.26 +/- 0.00
+mean pcr loss: 0.00033 +/- 0.00000
+sensitivity level: low (range=0.033)
+
+--- significance tests (Welch t-test) ---
+exp1_reg_coef_last_k_goal_sr: baseline=1.0 vs best=1.0 | metric=mean_last_k_goal_sr | p=nan | significant=False
+exp1_reg_coef_auc_goal_sr: baseline=1.0 vs best=1.0 | metric=auc_goal_sr | p=nan | significant=False
+exp2_reg_his_idx_last_k_goal_sr: baseline=2.0 vs best=1.0 | metric=mean_last_k_goal_sr | p=nan | significant=False
+exp2_reg_his_idx_auc_goal_sr: baseline=2.0 vs best=1.0 | metric=auc_goal_sr | p=nan | significant=False
+exp3_invest_window_size_last_k_goal_sr: baseline=10.0 vs best=10.0 | metric=mean_last_k_goal_sr | p=nan | significant=False
+exp3_invest_window_size_auc_goal_sr: baseline=10.0 vs best=10.0 | metric=auc_goal_sr | p=nan | significant=False
+exp4_decay_factor_last_k_goal_sr: baseline=0.8 vs best=0.95 | metric=mean_last_k_goal_sr | p=nan | significant=False
+exp4_decay_factor_auc_goal_sr: baseline=0.8 vs best=0.95 | metric=auc_goal_sr | p=nan | significant=False
+
+--- recommended config ---
+{'reg_coef': 1.0, 'reg_his_idx': 1, 'invest_window_size': 10, 'decay_factor': 0.95}
+================================================================================

@@ -1,0 +1,9 @@
+experiment,metric,baseline,best,baseline_mean,best_mean,baseline_std,best_std,t_stat,p_value,cohens_d,significant_p<0.05
+exp1_reg_coef_last_k_goal_sr,mean_last_k_goal_sr,1.0,1.0,1.0,1.0,,,,,,False
+exp1_reg_coef_auc_goal_sr,auc_goal_sr,1.0,1.0,0.8194444444444445,0.8194444444444445,,,,,,False
+exp2_reg_his_idx_last_k_goal_sr,mean_last_k_goal_sr,2.0,1.0,1.0,1.0,,,,,,False
+exp2_reg_his_idx_auc_goal_sr,auc_goal_sr,2.0,1.0,0.7222222222222222,0.888888888888889,,,,,,False
+exp3_invest_window_size_last_k_goal_sr,mean_last_k_goal_sr,10.0,10.0,1.0,1.0,,,,,,False
+exp3_invest_window_size_auc_goal_sr,auc_goal_sr,10.0,10.0,0.9027777777777779,0.9027777777777779,,,,,,False
+exp4_decay_factor_last_k_goal_sr,mean_last_k_goal_sr,0.8,0.95,0.9666666666666668,1.0,,,,,,False
+exp4_decay_factor_auc_goal_sr,auc_goal_sr,0.8,0.95,0.7708333333333334,0.8819444444444445,,,,,,False
